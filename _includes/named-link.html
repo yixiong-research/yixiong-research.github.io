@@ -1,0 +1,6 @@
+{%- assign destination = site.data.links[include.name] -%}
+{%- if destination -%}
+  <a href="{{ destination | escape }}">{{ include.name | escape }}</a>
+{%- else -%}
+  {{ include.name | escape }}
+{%- endif -%}

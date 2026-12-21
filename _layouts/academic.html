@@ -1,0 +1,36 @@
+---
+layout: compress
+---
+<!doctype html>
+<html lang="{{ site.locale | slice: 0, 2 }}" class="no-js">
+  <head>
+    {% include head.html %}
+    {% include head/custom.html %}
+  </head>
+  <body>
+    <header class="academic-header">
+      <nav class="academic-nav" aria-label="Main navigation">
+        {% assign current_url = page.url %}
+        {% if current_url == '/publications/' or current_url == '/working-papers/' %}
+          {% assign current_url = '/research/' %}
+        {% endif %}
+        {% for link in site.data.navigation.main %}
+          <a href="{{ link.url | relative_url }}"{% if current_url == link.url %} aria-current="page"{% endif %}>{{ link.title | escape }}</a>
+        {% endfor %}
+      </nav>
+    </header>
+
+    <main id="main" class="academic-page">
+      {% unless page.home %}
+        <h1 class="academic-title">{{ page.heading | default: page.title | escape }}</h1>
+      {% endunless %}
+      {{ content }}
+    </main>
+
+    <footer class="academic-footer">
+      <span>&copy; {{ site.time | date: '%Y' }} {{ site.name | default: site.title }}</span>
+      <span><a href="{{ '/sitemap/' | relative_url }}">Sitemap</a> &nbsp;·&nbsp; <a href="https://github.com/academicpages/academicpages.github.io">Academic Pages</a></span>
+    </footer>
+    {% include footer/custom.html %}
+  </body>
+</html>

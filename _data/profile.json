@@ -1,0 +1,134 @@
+{
+  "publications": [
+    {
+      "title": "Spatiotemporal resource-dependent resilience optimization of infrastructure networks under epistemic disruption uncertainty",
+      "authors": "Yuanyuan Liu, Maoqi Liu, Guodong Yu, Peixin Zhao, Qingchun Meng, Yi Xiong",
+      "journal": "Reliability Engineering & System Safety",
+      "year": "2027",
+      "detail": "278 (Part 4), 113623",
+      "url": "https://doi.org/10.1016/j.ress.2026.113623"
+    },
+    {
+      "title": "Data-driven reliable shelter location during hurricane evacuation",
+      "journal": "IISE Transactions",
+      "year": "2026",
+      "detail": "58(3), 358–376",
+      "url": "https://doi.org/10.1080/24725854.2025.2505479"
+    },
+    {
+      "title": "Designing a cross-regional emergency response network considering spatiotemporal evolution: A smart predict-then-optimise method",
+      "journal": "Transportation Research Part E",
+      "year": "2026",
+      "detail": "206, 104547",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1366554525005757"
+    },
+    {
+      "title": "Examining Emerging Risks of Vehicle Electrification in Emergency Medical Transport",
+      "journal": "Risk Analysis",
+      "year": "2025",
+      "detail": "45(12), 4947–4962",
+      "url": "https://doi.org/10.1111/risa.70148"
+    }
+  ],
+  "working_papers": [
+    {
+      "title": "Cold-Start Peak Demand Forecasting and Robust Rider Prepositioning in On-Demand Food Delivery",
+      "status": "Under revision",
+      "journal": "IISE Transactions"
+    },
+    {
+      "title": "User Trade-Offs in Last-Mile Delivery: Evidence From a Canadian National Survey",
+      "status": "Under revision",
+      "journal": "Transportation Research Part A"
+    },
+    {
+      "title": "The Reliable Optical Network Design Problem: A Distributionally Robust Optimization Approach",
+      "status": "Under revision",
+      "journal": "INFORMS Journal on Computing"
+    }
+  ],
+  "teaching": [
+    {
+      "course": "Math 1ZC3 · Engineering Mathematics I",
+      "level": "Undergraduate",
+      "term": "Fall 2026"
+    },
+    {
+      "course": "O610 · Business Analytics",
+      "level": "MBA",
+      "term": "Fall 2026"
+    },
+    {
+      "course": "2OC3 · Operations Management",
+      "level": "Undergraduate",
+      "term": "Winter 2026"
+    },
+    {
+      "course": "Math Help Centre",
+      "level": "",
+      "term": "Winter 2026"
+    },
+    {
+      "course": "Math 1ZC3 · Engineering Mathematics I",
+      "level": "Undergraduate",
+      "term": "Fall 2025"
+    },
+    {
+      "course": "Math Help Centre",
+      "level": "",
+      "term": "Fall 2025"
+    }
+  ],
+  "talks": [
+    {
+      "title": "Cold-Start Peak Demand Forecasting and Robust Rider Prepositioning in On-Demand Food Delivery",
+      "event": "Smart Freight Centre",
+      "event_type": "Seminar",
+      "location": "Hamilton, Ontario",
+      "date": "Sep 16, 2026"
+    },
+    {
+      "title": "The Reliable Optical Network Design Problem: A Distributionally Robust Optimization Approach",
+      "event": "2026 POMS China",
+      "location": "Xi’an, China",
+      "date": "Jul 17–21, 2026"
+    },
+    {
+      "title": "User Trade-Offs in Last-Mile Delivery: Evidence From a Canadian National Survey",
+      "event": "DSI Annual Conference 2025",
+      "program": "https://decisionsciences.org/wp-content/uploads/2025-Conference-Program.pdf#page=132",
+      "location": "Orlando, FL",
+      "date": "Nov 22–24, 2025"
+    },
+    {
+      "title": "Leveraging Public Transit for Last-Mile Food Aid: An Integrated Platform Proposal",
+      "event": "DSI Annual Conference 2025",
+      "program": "https://decisionsciences.org/wp-content/uploads/2025-Conference-Program.pdf#page=116",
+      "location": "Orlando, FL",
+      "date": "Nov 22–24, 2025"
+    },
+    {
+      "title": "Examining Emerging Risks of Vehicle Electrification in Emergency Medical Transport",
+      "event": "ITE Joint Mini Transportation Conference 2025",
+      "location": "Burlington, Ontario",
+      "date": "Oct 1, 2025"
+    }
+  ],
+  "experience": [
+    {
+      "organization": "Geotab",
+      "role": "Research Scientist",
+      "dates": "Starts Jan 2027",
+      "internship": true,
+      "partner": "Mitacs",
+      "summary": "internship project on generating commercial vehicle trajectories with large language models (LLMs)."
+    },
+    {
+      "organization": "Cardinal Operations",
+      "role": "Operations Research and Optimization Algorithm Engineer Intern",
+      "dates": "Jun–Nov 2024",
+      "internship": true,
+      "summary": "Optimized demand forecasting and replenishment algorithms for Starbucks China’s supply chain."
+    }
+  ]
+}

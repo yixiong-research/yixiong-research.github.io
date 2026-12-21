@@ -1,0 +1,15 @@
+dist/
+.DS_Store
+__pycache__/
+.sites-local/
+_site/
+.bundle/
+.jekyll-cache/
+.sass-cache/
+vendor/bundle/
+
+# Local CV materials and generated documents
+/docs/cv/
+/images/WechatIMG239.jpg
+/output/
+/tmp/
