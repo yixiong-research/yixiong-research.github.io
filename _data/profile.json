@@ -81,6 +81,12 @@
   ],
   "talks": [
     {
+      "title": "Bus Lockers on Public Transit: Reliable Access, Equity, and Managerial Implications",
+      "event": "Future of Our Planet Conference 2026",
+      "location": "Hamilton, Ontario",
+      "date": "Nov 24, 2026"
+    },
+    {
       "title": "Cold-Start Peak Demand Forecasting and Robust Rider Prepositioning in On-Demand Food Delivery",
       "event": "Smart Freight Centre",
       "event_type": "Seminar",
@@ -92,6 +98,13 @@
       "event": "2026 POMS China",
       "location": "Xi’an, China",
       "date": "Jul 17–21, 2026"
+    },
+    {
+      "id": "asac-2026",
+      "title": "Cold-Start Peak Demand Forecasting and Robust Rider Prepositioning in On-Demand Food Delivery",
+      "event": "ASAC Annual Conference 2026",
+      "location": "Calgary, Alberta",
+      "date": "May 24, 2026"
     },
     {
       "title": "User Trade-Offs in Last-Mile Delivery: Evidence From a Canadian National Survey",
