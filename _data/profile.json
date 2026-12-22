@@ -130,5 +130,21 @@
       "internship": true,
       "summary": "Optimized demand forecasting and replenishment algorithms for Starbucks China’s supply chain."
     }
+  ],
+  "awards": [
+    {
+      "name": "First Place, SimOpt Competition",
+      "date": "2026",
+      "detail": "Team award announced at the 2026 Winter Simulation Conference.",
+      "url": "https://connect.informs.org/discussion/2026-simopt-competition-4",
+      "featured": true
+    },
+    {
+      "name": "Canadian Transportation Research Forum (CTRF) Scholarship",
+      "date": "2026–27",
+      "detail": "Sponsored by Transport Canada.",
+      "url": "https://ctrf.ca/scholarships/#:~:text=Yi%20Xiong%2C%20McMaster%20University",
+      "featured": true
+    }
   ]
 }

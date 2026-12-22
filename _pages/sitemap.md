@@ -10,5 +10,6 @@ permalink: /sitemap/
 - [Working papers]({{ '/working-papers/' | relative_url }})
 - [Talks and presentations]({{ '/talks/' | relative_url }})
 - [Teaching & Industry]({{ '/teaching/' | relative_url }})
+- [Awards]({{ '/awards/' | relative_url }})
 
 [XML sitemap]({{ '/sitemap.xml' | relative_url }})
