@@ -7,6 +7,17 @@ description: My cats and everyday life outside of research.
 
 My cats and life away from my desk.
 
+<div class="cat-photos">
+  <figure>
+    <img src="{{ '/images/life/yami.jpg' | relative_url }}" width="1280" height="1707" alt="Yami peeking out from under a chair with both white paws stretched forward.">
+    <figcaption>Yami</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/images/life/panda.jpg' | relative_url }}" width="1080" height="1080" alt="Panda sitting on a scale in a sunny corner of the room.">
+    <figcaption>Panda</figcaption>
+  </figure>
+</div>
+
 {% include cats.svg %}
 
 {% comment %}
