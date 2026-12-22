@@ -93,6 +93,13 @@ body a:hover { color: var(--accent); text-decoration: underline; }
 .profile h1 { font-size: 2.6rem; margin-bottom: 0.5rem; }
 .profile p { line-height: 1.55; }
 .lakeshore { width: 100%; height: auto; color: var(--sketch); }
+.cats {
+  display: block;
+  width: min(100%, 560px);
+  height: auto;
+  margin: 2rem auto;
+  color: var(--sketch);
+}
 .contact {
   display: flex;
   flex-wrap: wrap;
@@ -163,6 +170,7 @@ body a:hover { color: var(--accent); text-decoration: underline; }
 
 @media (max-width: 760px) {
   .profile { grid-template-columns: 1fr 32%; }
+  .academic-nav { column-gap: 2.3vw; }
 }
 
 @media (max-width: 630px) {
@@ -182,6 +190,17 @@ body a:hover { color: var(--accent); text-decoration: underline; }
   .academic-record .role { display: block; margin: 0; }
   .research-paper--illustrated { grid-template-columns: 1fr; }
   .research-paper__image { max-width: 240px; }
+}
+
+@media (max-width: 575px) {
+  .academic-nav {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(3, auto);
+    justify-content: space-between;
+    font-size: clamp(0.8rem, 3.7vw, 1rem);
+  }
+  .cats { margin-block: 1.25rem; }
 }
 
 @media (max-width: 360px) {

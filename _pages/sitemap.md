@@ -11,5 +11,6 @@ permalink: /sitemap/
 - [Talks and presentations]({{ '/talks/' | relative_url }})
 - [Teaching & Industry]({{ '/teaching/' | relative_url }})
 - [Awards]({{ '/awards/' | relative_url }})
+- [Beyond Research]({{ '/beyond-research/' | relative_url }})
 
 [XML sitemap]({{ '/sitemap.xml' | relative_url }})

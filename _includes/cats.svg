@@ -1,0 +1,33 @@
+<svg class="cats" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 236" role="img" aria-label="Two cats on a windowsill looking out over a lake at sunset" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65">
+  <!-- Beyond the window -->
+  <circle cx="399" cy="77" r="38" fill="var(--sun)" stroke="none"/>
+  <path fill="currentColor" opacity=".08" stroke="none" d="M23 156Q88 133 141 142T263 130Q331 106 370 124T468 126L535 156Z"/>
+  <path fill="currentColor" opacity=".12" stroke="none" d="M60 157Q134 134 179 146T308 145Q351 140 402 147Q465 123 494 137L540 157Z"/>
+  <g stroke-width="1.2" opacity=".85">
+    <path d="M25 157h99m173 0h236m-205 8h23m19 0h54m-48 5h35m-20 6h29m-24 6h10m-78 2h27m85-10h17m-4-8h39M70 167h48m-25 10h14"/>
+    <path d="M327 67q8-1 12 5 3-8 11-10m-44-9q5-1 9 3 2-5 7-7m-18 32q5-1 8 3 2-5 8-6"/>
+    <path d="M443 148v-35q-4 18-18 34zm4-28 10 28-10-1zm-24 32q21 2 38-1l-6 5h-26z" fill="white"/>
+  </g>
+  <!-- Windowsill and shadows -->
+  <path d="M12 195h536M62 202h419m-20 7h42" stroke-width="1.4"/>
+  <ellipse cx="246" cy="192" rx="167" ry="5" fill="currentColor" stroke="none" opacity=".1"/>
+  <!-- Taller cat -->
+  <g fill="white">
+    <path d="M155 188C129 188 99 199 80 183C64 169 73 149 87 149C95 149 98 158 90 161C79 166 82 179 96 180C117 182 133 167 155 171Z"/>
+    <path d="M143 193C118 192 112 172 118 149C124 122 151 109 151 82C139 74 135 66 136 50L133 21Q132 15 137 18L160 34Q176 29 194 34L217 19Q221 16 220 23L216 51Q218 71 199 83C202 115 225 122 232 152Q241 192 213 193Z"/>
+  </g>
+  <g fill="currentColor" stroke="none" opacity=".16">
+    <path d="M151 82C139 74 135 66 136 50L133 21Q132 15 137 18L160 34Q176 29 194 34L217 19Q221 16 220 23L216 51Q218 71 199 83Q176 92 151 82Z"/>
+    <path d="M159 87Q178 94 194 87C191 103 201 125 214 147C226 169 209 191 177 189C148 187 137 172 141 151C145 128 164 113 159 87Z"/>
+  </g>
+  <path d="M141 49l-3-23 16 11m45 0 15-11-3 22M139 60l-17-4m17 9-19 1m94-6 16-5m-17 10 18 1M151 82q23 11 48 1M127 151q-8 17 2 26m-26 3 3 10m7-13 3 11M158 109l14 5-15 1m37 9-14 4 15 2" stroke-width="1.35"/>
+  <!-- Smaller cat, leaning in -->
+  <path fill="white" d="M246 193C226 193 217 179 222 161Q226 145 240 124Q230 118 228 106L220 84Q219 79 224 81L245 90Q258 84 271 86L287 71Q290 69 290 74L291 97Q296 111 281 123C286 141 308 151 310 169Q312 192 291 193Z"/>
+  <g fill="var(--sun)" stroke="none">
+    <path d="M229 107L221 84Q220 80 224 82L245 91Q255 86 263 87Q260 103 247 108Q237 112 229 107Z"/>
+    <path d="M269 131Q279 135 297 157C306 171 293 189 276 190C256 191 249 175 254 160Q265 144 269 131Z"/>
+  </g>
+  <path d="M228 98l-3-11 15 6m36-6 10-10 1 13m-47 34q19 8 41-1m11-20 11-5m-12 9 14-1M230 111l-14 1m16 4-12 4" stroke-width="1.35"/>
+  <path fill="white" d="M284 175C303 176 324 192 341 180C350 173 350 165 357 168C366 172 355 191 340 193C320 197 300 186 285 186"/>
+  <path d="M306 180l-3 9m14-6-2 9m13-8-1 9"/>
+</svg>

@@ -17,7 +17,8 @@ class Links(HTMLParser):
 root, origin, prefix = Path(sys.argv[1]), sys.argv[2].rstrip('/'), sys.argv[3].rstrip('/')
 errors = []
 for page in ('index.html', 'research/index.html', 'publications/index.html', 'working-papers/index.html',
-             'teaching/index.html', 'talks/index.html', 'awards/index.html', 'sitemap/index.html'):
+             'teaching/index.html', 'talks/index.html', 'awards/index.html',
+             'beyond-research/index.html', 'sitemap/index.html'):
     if not (root / page).is_file():
         errors.append(f'Missing page: {page}')
 html_files = list(root.rglob('*.html'))
